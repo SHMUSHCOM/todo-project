@@ -2,6 +2,7 @@
 - Create a nice 404 page
 - Add line to timeline panel
 - Add error handling to the backend
+- Add this list to the UI
 
 **Questions**:
 - Is there a strategy for when to create new components?
